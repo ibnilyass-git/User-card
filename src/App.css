@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.papa{
+  display: flex;
+  flex-wrap: wrap;
+}
+.card {
+  width: 300px;
+  height: 380px;
+background: #0f8f8f;
+background: linear-gradient(0deg, rgba(25, 164, 183, 0.55) 18%, rgba(245, 245, 245, 1) 67%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  margin: 30px 15px;
+  border-radius: 40px;
+  border: 1px solid #dadada;
+}
+.upload {
+  display: flex;
+  width: 20px;
+  height: 30px;
+  position: relative;
+  top: 25px;
+  left: 245px;
+}
+.profile img {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  border: 2px solid #dadada;
+  margin: 30px 0px 5px 30px;
+  object-fit: cover;
+}
+.name,
+p {
+  margin-left: 30px;
+}
+.status {
+  color: #555;
+}
+.skills{
+  margin-left: 20px;
+}
+.profile button{
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.2));
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 15px;
+  border: none;
+  width: 80px;
+  height: 20px;
+  margin: 4px;
+  box-shadow: 0 2px 8px rgba(31, 38, 135, 0.1);
+  font-size: 10px;
+}
+.about ul{
+  display: flex;
+  list-style: none;
+  margin-top: 15px;
+  justify-content: space-around;
+  margin-left: 20px;
+  margin-right: 20px;
+  
+}
+.about ul li{font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.line{
+  width: .1px;
+  height: 20px;
+  background-color:#dadada;
+  margin: 10px 0px 0px 0px;
+}
+small{
+  color: #555;
+  font-weight: 500;
+}
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+#contact {
+ /* 1. The Tint & Blur */
+  background: rgba(255, 255, 255, 0.35); 
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  
+  /* 2. The Multi-Layer Shine */
+  box-shadow: 
+    /* Top Highlight (The Sun) */
+    inset 0 4px 6px rgba(255, 255, 255, 0.6), 
+    
+    /* Bottom Rim Light (The Glow) */
+    inset 0 -3px 8px rgba(255, 255, 255, 0.4),
+    
+    /* Left/Right soft edges */
+    inset 2px 0 4px rgba(255, 255, 255, 0.2),
+    
+    /* Natural Shadow on the background */
+    0 8px 16px rgba(0, 0, 0, 0.08);
+
+  /* 3. The Subtle Border (Acts as the glass edge) */
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  transition: 
+    transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1),
+    padding 0.4s ease,
+    box-shadow 0.4s ease;
+  
+  border-radius: 100px;
+  border: none;
+  height: 55px;
+  width: 180px;
+  margin: 2px;
+}
+#contact:hover {
+ transform: scaleX(1.15) scaleY(1.05); 
+  
+  /* Make the "wet" highlights stronger but NOT white */
+  box-shadow: 
+    inset 0 8px 12px rgba(255, 255, 255, 0.4),
+    inset 0 -4px 10px rgba(255, 255, 255, 0.2),
+    0 20px 40px rgba(0, 0, 0, 0.1);
+    
+  /* Keeps the border clean but slightly more visible */
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+.bookmark {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+    background: rgba(255, 255, 255, 0.35); 
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+    box-shadow: 
+    /* Top Highlight (The Sun) */
+    inset 0 4px 6px rgba(255, 255, 255, 0.6), 
+    
+    /* Bottom Rim Light (The Glow) */
+    inset 0 -3px 8px rgba(255, 255, 255, 0.4),
+    
+    /* Left/Right soft edges */
+    inset 2px 0 4px rgba(255, 255, 255, 0.2),
+    
+    /* Natural Shadow on the background */
+    0 8px 16px rgba(0, 0, 0, 0.08);
+
+  border: none;
+  cursor: pointer;
+}
